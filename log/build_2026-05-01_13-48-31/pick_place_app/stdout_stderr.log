@@ -1,0 +1,16 @@
+running develop
+running egg_info
+creating pick_place_app.egg-info
+writing pick_place_app.egg-info/PKG-INFO
+writing dependency_links to pick_place_app.egg-info/dependency_links.txt
+writing entry points to pick_place_app.egg-info/entry_points.txt
+writing requirements to pick_place_app.egg-info/requires.txt
+writing top-level names to pick_place_app.egg-info/top_level.txt
+writing manifest file 'pick_place_app.egg-info/SOURCES.txt'
+reading manifest file 'pick_place_app.egg-info/SOURCES.txt'
+writing manifest file 'pick_place_app.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick-place-app.egg-link (link to .)
+Installing move_arm script to /home/abhirami/pp_ws/install/pick_place_app/lib/pick_place_app
+
+Installed /home/abhirami/pp_ws/build/pick_place_app

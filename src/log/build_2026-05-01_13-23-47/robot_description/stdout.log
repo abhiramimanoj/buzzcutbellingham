@@ -1,0 +1,8 @@
+running egg_info
+creating ../build/robot_description/pick_place_app.egg-info
+writing ../build/robot_description/pick_place_app.egg-info/PKG-INFO
+writing dependency_links to ../build/robot_description/pick_place_app.egg-info/dependency_links.txt
+writing entry points to ../build/robot_description/pick_place_app.egg-info/entry_points.txt
+writing requirements to ../build/robot_description/pick_place_app.egg-info/requires.txt
+writing top-level names to ../build/robot_description/pick_place_app.egg-info/top_level.txt
+writing manifest file '../build/robot_description/pick_place_app.egg-info/SOURCES.txt'

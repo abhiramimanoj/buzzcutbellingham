@@ -1,0 +1,5 @@
+  File "/home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app/pick_place_node.py", line 64
+    ARM_JOINT_NAMES = [
+                      
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+

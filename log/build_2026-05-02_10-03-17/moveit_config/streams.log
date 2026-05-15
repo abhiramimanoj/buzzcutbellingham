@@ -1,0 +1,39 @@
+[0.068s] Invoking command in '/home/abhirami/pp_ws/build/moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhirami/balance_ws/install/self_balance_bot:/opt/ros/humble /usr/bin/cmake --build /home/abhirami/pp_ws/build/moveit_config -- -j16 -l16
+[1.776s] Invoked command in '/home/abhirami/pp_ws/build/moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhirami/balance_ws/install/self_balance_bot:/opt/ros/humble /usr/bin/cmake --build /home/abhirami/pp_ws/build/moveit_config -- -j16 -l16
+[1.797s] Invoking command in '/home/abhirami/pp_ws/build/moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhirami/balance_ws/install/self_balance_bot:/opt/ros/humble /usr/bin/cmake --install /home/abhirami/pp_ws/build/moveit_config
+[1.811s] -- Install configuration: ""
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/ament_index/resource_index/package_run_dependencies/moveit_config
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/ament_index/resource_index/parent_prefix_path/moveit_config
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/environment/ament_prefix_path.sh
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/environment/ament_prefix_path.dsv
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/environment/path.sh
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/environment/path.dsv
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/local_setup.bash
+[1.812s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/local_setup.sh
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/local_setup.zsh
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/local_setup.dsv
+[1.813s] -- Installing: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/package.dsv
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/ament_index/resource_index/packages/moveit_config
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/cmake/moveit_configConfig.cmake
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/cmake/moveit_configConfig-version.cmake
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/package.xml
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/warehouse_db.launch.py
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/demo.launch.py
+[1.813s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/moveit_rviz.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/rsp.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/spawn_controllers.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/setup_assistant.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/move_group.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/launch/static_virtual_joint_tfs.launch.py
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/ros2_controllers.yaml
+[1.814s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/joint_limits.yaml
+[1.815s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/kinematics.yaml
+[1.815s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/moveit_controllers.yaml
+[1.815s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/moveit.rviz
+[1.815s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/sensors_3d.yaml
+[1.815s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/pilz_cartesian_limits.yaml
+[1.816s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/config/fr3.srdf
+[1.816s] -- Up-to-date: /home/abhirami/pp_ws/install/moveit_config/share/moveit_config/.setup_assistant
+[1.818s] Invoked command in '/home/abhirami/pp_ws/build/moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhirami/balance_ws/install/self_balance_bot:/opt/ros/humble /usr/bin/cmake --install /home/abhirami/pp_ws/build/moveit_config

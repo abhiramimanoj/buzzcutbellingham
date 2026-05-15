@@ -1,0 +1,4 @@
+[console_scripts]
+keyboard_control = robot_control_app.keyboard_control_node:main
+keyboard_control_node = robot_control_app.keyboard_control_node:main
+

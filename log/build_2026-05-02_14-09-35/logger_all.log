@@ -1,0 +1,163 @@
+[0.249s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'robot_control_app', '--symlink-install']
+[0.249s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['robot_control_app'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7c9600f7e0e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c9600f7d360>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c9600f7d360>>)
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.674s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/abhirami/pp_ws'
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.675s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.781s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.782s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.783s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.784s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.785s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.786s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extension 'ignore'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extension 'ignore_ament_install'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extensions ['colcon_pkg']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extension 'colcon_pkg'
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extensions ['colcon_meta']
+[0.787s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extension 'colcon_meta'
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extensions ['ros']
+[0.788s] Level 1:colcon.colcon_core.package_identification:_identify(src/moveit_config) by extension 'ros'
+[0.795s] DEBUG:colcon.colcon_core.package_identification:Package 'src/moveit_config' with type 'ros.ament_cmake' and name 'moveit_config'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extensions ['ignore', 'ignore_ament_install']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extension 'ignore'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extension 'ignore_ament_install'
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extensions ['colcon_pkg']
+[0.795s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extension 'colcon_pkg'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extensions ['colcon_meta']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extension 'colcon_meta'
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extensions ['ros']
+[0.796s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_app) by extension 'ros'
+[0.797s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_control_app' with type 'ros.ament_python' and name 'robot_control_app'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[0.797s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[0.798s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[0.799s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_python' and name 'robot_description'
+[0.799s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.799s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.799s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.799s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.799s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.853s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'moveit_config' in 'src/moveit_config'
+[0.853s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'robot_description' in 'src/robot_description'
+[0.854s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.855s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.859s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/abhirami/ros2_wss/install
+[0.859s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/abhirami/balance_ws/install
+[0.863s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 455 installed packages in /opt/ros/humble
+[0.869s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.985s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_args' from command line to 'None'
+[0.985s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_target' from command line to 'None'
+[0.985s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.985s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.986s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_clean_first' from command line to 'False'
+[0.986s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'cmake_force_configure' from command line to 'False'
+[0.986s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'ament_cmake_args' from command line to 'None'
+[0.986s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.986s] Level 5:colcon.colcon_core.verb:set package 'robot_control_app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.986s] DEBUG:colcon.colcon_core.verb:Building package 'robot_control_app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhirami/pp_ws/build/robot_control_app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhirami/pp_ws/install/robot_control_app', 'merge_install': False, 'path': '/home/abhirami/pp_ws/src/robot_control_app', 'symlink_install': True, 'test_result_base': None}
+[0.986s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.988s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.988s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abhirami/pp_ws/src/robot_control_app' with build type 'ament_python'
+[0.989s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_app', 'ament_prefix_path')
+[0.993s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.993s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/ament_prefix_path.ps1'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/ament_prefix_path.dsv'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/ament_prefix_path.sh'
+[0.997s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.997s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.669s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abhirami/pp_ws/src/robot_control_app'
+[1.670s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.670s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.632s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhirami/pp_ws/build/robot_control_app': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhirami/pp_ws/build/robot_control_app/build --no-deps symlink_data
+[3.894s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_app', 'pythonpath_develop')
+[3.895s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/build/robot_control_app/share/robot_control_app/hook/pythonpath_develop.ps1'
+[3.896s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhirami/pp_ws/build/robot_control_app' returned '0': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhirami/pp_ws/build/robot_control_app/build --no-deps symlink_data
+[3.897s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhirami/pp_ws/build/robot_control_app/share/robot_control_app/hook/pythonpath_develop.dsv'
+[3.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/build/robot_control_app/share/robot_control_app/hook/pythonpath_develop.sh'
+[3.904s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app' for CMake module files
+[3.905s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app' for CMake config files
+[3.907s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app/lib'
+[3.907s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app/bin'
+[3.908s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app/lib/pkgconfig/robot_control_app.pc'
+[3.908s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages'
+[3.908s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_app', 'pythonpath')
+[3.909s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/pythonpath.ps1'
+[3.910s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/pythonpath.dsv'
+[3.911s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/hook/pythonpath.sh'
+[3.913s] Level 1:colcon.colcon_core.environment:checking '/home/abhirami/pp_ws/install/robot_control_app/bin'
+[3.914s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_control_app)
+[3.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/package.ps1'
+[3.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/package.dsv'
+[3.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/package.sh'
+[3.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/package.bash'
+[3.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app/package.zsh'
+[3.926s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhirami/pp_ws/install/robot_control_app/share/colcon-core/packages/robot_control_app)
+[3.927s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.927s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.928s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.928s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.938s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.938s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.939s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.963s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.964s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhirami/pp_ws/install/local_setup.ps1'
+[3.966s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhirami/pp_ws/install/_local_setup_util_ps1.py'
+[3.968s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhirami/pp_ws/install/setup.ps1'
+[3.971s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhirami/pp_ws/install/local_setup.sh'
+[3.973s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhirami/pp_ws/install/_local_setup_util_sh.py'
+[3.974s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhirami/pp_ws/install/setup.sh'
+[3.977s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhirami/pp_ws/install/local_setup.bash'
+[3.980s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhirami/pp_ws/install/setup.bash'
+[3.983s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhirami/pp_ws/install/local_setup.zsh'
+[3.984s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhirami/pp_ws/install/setup.zsh'

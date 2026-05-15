@@ -1,0 +1,3 @@
+[console_scripts]
+move_arm = pick_place_app.pick_place_node:main
+

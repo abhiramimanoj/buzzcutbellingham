@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/robot_control_app/robot_control_app.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_control_app/robot_control_app.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_control_app/robot_control_app.egg-info/entry_points.txt
+writing requirements to ../../build/robot_control_app/robot_control_app.egg-info/requires.txt
+writing top-level names to ../../build/robot_control_app/robot_control_app.egg-info/top_level.txt
+reading manifest file '../../build/robot_control_app/robot_control_app.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_control_app/robot_control_app.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/abhirami/pp_ws/build/robot_control_app/build
+creating /home/abhirami/pp_ws/build/robot_control_app/build/lib
+creating /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app
+copying robot_control_app/keyboard_control_node.py -> /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app
+copying robot_control_app/__init__.py -> /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app
+running install
+running install_lib
+creating /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+copying /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app/keyboard_control_node.py -> /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+copying /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app/__init__.py -> /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+byte-compiling /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app/keyboard_control_node.py to keyboard_control_node.cpython-310.pyc
+byte-compiling /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app/__init__.py to __init__.cpython-310.pyc
+running install_data
+running install_egg_info
+removing '/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/robot_control_app/robot_control_app.egg-info to /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app-0.0.0-py3.10.egg-info
+running install_scripts
+Installing keyboard_control script to /home/abhirami/pp_ws/install/robot_control_app/lib/robot_control_app
+Installing keyboard_control_node script to /home/abhirami/pp_ws/install/robot_control_app/lib/robot_control_app
+writing list of installed files to '/home/abhirami/pp_ws/build/robot_control_app/install.log'

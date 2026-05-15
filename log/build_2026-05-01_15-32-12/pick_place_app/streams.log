@@ -1,0 +1,23 @@
+[1.030s] Invoking command in '/home/abhirami/pp_ws/src/pick_place_app': PYTHONPATH=/home/abhirami/pp_ws/build/pick_place_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pick_place_app build --build-base /home/abhirami/pp_ws/build/pick_place_app/build install --record /home/abhirami/pp_ws/build/pick_place_app/install.log --single-version-externally-managed
+[1.448s] running egg_info
+[1.450s] writing ../../build/pick_place_app/pick_place_app.egg-info/PKG-INFO
+[1.451s] writing dependency_links to ../../build/pick_place_app/pick_place_app.egg-info/dependency_links.txt
+[1.451s] writing entry points to ../../build/pick_place_app/pick_place_app.egg-info/entry_points.txt
+[1.451s] writing requirements to ../../build/pick_place_app/pick_place_app.egg-info/requires.txt
+[1.451s] writing top-level names to ../../build/pick_place_app/pick_place_app.egg-info/top_level.txt
+[1.455s] reading manifest file '../../build/pick_place_app/pick_place_app.egg-info/SOURCES.txt'
+[1.456s] writing manifest file '../../build/pick_place_app/pick_place_app.egg-info/SOURCES.txt'
+[1.456s] running build
+[1.456s] running build_py
+[1.456s] copying pick_place_app/pick_place_node.py -> /home/abhirami/pp_ws/build/pick_place_app/build/lib/pick_place_app
+[1.457s] running install
+[1.457s] running install_lib
+[1.458s] copying /home/abhirami/pp_ws/build/pick_place_app/build/lib/pick_place_app/pick_place_node.py -> /home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app
+[1.459s] byte-compiling /home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app/pick_place_node.py to pick_place_node.cpython-310.pyc
+[1.460s] running install_egg_info
+[1.464s] removing '/home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app-0.0.0-py3.10.egg-info' (and everything under it)
+[1.464s] Copying ../../build/pick_place_app/pick_place_app.egg-info to /home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app-0.0.0-py3.10.egg-info
+[1.465s] running install_scripts
+[1.503s] Installing move_arm script to /home/abhirami/pp_ws/install/pick_place_app/lib/pick_place_app
+[1.503s] writing list of installed files to '/home/abhirami/pp_ws/build/pick_place_app/install.log'
+[1.540s] Invoked command in '/home/abhirami/pp_ws/src/pick_place_app' returned '0': PYTHONPATH=/home/abhirami/pp_ws/build/pick_place_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pick_place_app build --build-base /home/abhirami/pp_ws/build/pick_place_app/build install --record /home/abhirami/pp_ws/build/pick_place_app/install.log --single-version-externally-managed

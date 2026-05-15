@@ -1,0 +1,33 @@
+[1.360s] Invoking command in '/home/abhirami/pp_ws/build/robot_control_app': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/abhirami/pp_ws/build/robot_control_app/build
+[1.777s] running develop
+[2.049s] Removing /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot-control-app.egg-link (link to .)
+[2.086s] Invoked command in '/home/abhirami/pp_ws/build/robot_control_app' returned '0': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/abhirami/pp_ws/build/robot_control_app/build
+[2.089s] Invoking command in '/home/abhirami/pp_ws/src/robot_control_app': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_control_app build --build-base /home/abhirami/pp_ws/build/robot_control_app/build install --record /home/abhirami/pp_ws/build/robot_control_app/install.log --single-version-externally-managed install_data --force
+[2.427s] running egg_info
+[2.429s] writing ../../build/robot_control_app/robot_control_app.egg-info/PKG-INFO
+[2.429s] writing dependency_links to ../../build/robot_control_app/robot_control_app.egg-info/dependency_links.txt
+[2.429s] writing entry points to ../../build/robot_control_app/robot_control_app.egg-info/entry_points.txt
+[2.429s] writing requirements to ../../build/robot_control_app/robot_control_app.egg-info/requires.txt
+[2.429s] writing top-level names to ../../build/robot_control_app/robot_control_app.egg-info/top_level.txt
+[2.432s] reading manifest file '../../build/robot_control_app/robot_control_app.egg-info/SOURCES.txt'
+[2.433s] writing manifest file '../../build/robot_control_app/robot_control_app.egg-info/SOURCES.txt'
+[2.433s] running build
+[2.433s] running build_py
+[2.434s] copying robot_control_app/keyboard_control_node.py -> /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app
+[2.434s] running install
+[2.435s] running install_lib
+[2.436s] creating /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+[2.436s] copying /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app/keyboard_control_node.py -> /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+[2.436s] copying /home/abhirami/pp_ws/build/robot_control_app/build/lib/robot_control_app/__init__.py -> /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app
+[2.437s] byte-compiling /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app/keyboard_control_node.py to keyboard_control_node.cpython-310.pyc
+[2.438s] byte-compiling /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app/__init__.py to __init__.cpython-310.pyc
+[2.439s] running install_data
+[2.439s] copying resource/robot_control_app -> /home/abhirami/pp_ws/install/robot_control_app/share/ament_index/resource_index/packages
+[2.439s] copying package.xml -> /home/abhirami/pp_ws/install/robot_control_app/share/robot_control_app
+[2.439s] running install_egg_info
+[2.442s] Copying ../../build/robot_control_app/robot_control_app.egg-info to /home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages/robot_control_app-0.0.0-py3.10.egg-info
+[2.443s] running install_scripts
+[2.473s] Installing keyboard_control script to /home/abhirami/pp_ws/install/robot_control_app/lib/robot_control_app
+[2.473s] Installing keyboard_control_node script to /home/abhirami/pp_ws/install/robot_control_app/lib/robot_control_app
+[2.473s] writing list of installed files to '/home/abhirami/pp_ws/build/robot_control_app/install.log'
+[2.505s] Invoked command in '/home/abhirami/pp_ws/src/robot_control_app' returned '0': PYTHONPATH=/home/abhirami/pp_ws/build/robot_control_app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_control_app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_control_app build --build-base /home/abhirami/pp_ws/build/robot_control_app/build install --record /home/abhirami/pp_ws/build/robot_control_app/install.log --single-version-externally-managed install_data --force

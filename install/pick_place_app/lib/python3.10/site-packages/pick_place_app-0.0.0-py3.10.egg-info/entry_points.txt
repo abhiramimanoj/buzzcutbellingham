@@ -1,0 +1,6 @@
+[console_scripts]
+move_arm = pick_place_app.pick_place_node:main
+pick_place_node = pick_place_app.pick_place_node:main
+pick_place_node_v2 = pick_place_app.pick_place_node_v2:main
+spawn_objects = pick_place_app.spawn_objects:main
+

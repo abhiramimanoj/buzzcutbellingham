@@ -1,0 +1,19 @@
+[2.631s] Invoking command in '/home/abhirami/pp_ws/src/robot_description': PYTHONPATH=/home/abhirami/pp_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/abhirami/pp_ws/build/robot_description/build install --record /home/abhirami/pp_ws/build/robot_description/install.log --single-version-externally-managed
+[3.234s] running egg_info
+[3.236s] writing ../../build/robot_description/robot_description.egg-info/PKG-INFO
+[3.237s] writing dependency_links to ../../build/robot_description/robot_description.egg-info/dependency_links.txt
+[3.238s] writing entry points to ../../build/robot_description/robot_description.egg-info/entry_points.txt
+[3.238s] writing requirements to ../../build/robot_description/robot_description.egg-info/requires.txt
+[3.238s] writing top-level names to ../../build/robot_description/robot_description.egg-info/top_level.txt
+[3.243s] reading manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[3.245s] writing manifest file '../../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[3.246s] running build
+[3.246s] running build_py
+[3.247s] running install
+[3.248s] running install_lib
+[3.250s] running install_egg_info
+[3.255s] removing '/home/abhirami/pp_ws/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info' (and everything under it)
+[3.256s] Copying ../../build/robot_description/robot_description.egg-info to /home/abhirami/pp_ws/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info
+[3.257s] running install_scripts
+[3.313s] writing list of installed files to '/home/abhirami/pp_ws/build/robot_description/install.log'
+[3.379s] Invoked command in '/home/abhirami/pp_ws/src/robot_description' returned '0': PYTHONPATH=/home/abhirami/pp_ws/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_description build --build-base /home/abhirami/pp_ws/build/robot_description/build install --record /home/abhirami/pp_ws/build/robot_description/install.log --single-version-externally-managed

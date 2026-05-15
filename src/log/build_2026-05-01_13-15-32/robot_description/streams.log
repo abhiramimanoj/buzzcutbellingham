@@ -1,0 +1,33 @@
+[1.903s] Invoking command in '/home/abhirami/pp_ws/src/robot_description': PYTHONPATH=/home/abhirami/pp_ws/src/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_description build --build-base /home/abhirami/pp_ws/src/build/robot_description/build install --record /home/abhirami/pp_ws/src/build/robot_description/install.log --single-version-externally-managed install_data
+[2.437s] running egg_info
+[2.439s] creating ../build/robot_description/robot_description.egg-info
+[2.441s] writing ../build/robot_description/robot_description.egg-info/PKG-INFO
+[2.441s] writing dependency_links to ../build/robot_description/robot_description.egg-info/dependency_links.txt
+[2.441s] writing entry points to ../build/robot_description/robot_description.egg-info/entry_points.txt
+[2.441s] writing requirements to ../build/robot_description/robot_description.egg-info/requires.txt
+[2.441s] writing top-level names to ../build/robot_description/robot_description.egg-info/top_level.txt
+[2.442s] writing manifest file '../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[2.445s] reading manifest file '../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[2.446s] writing manifest file '../build/robot_description/robot_description.egg-info/SOURCES.txt'
+[2.446s] running build
+[2.447s] running build_py
+[2.447s] creating /home/abhirami/pp_ws/src/build/robot_description/build
+[2.447s] creating /home/abhirami/pp_ws/src/build/robot_description/build/lib
+[2.447s] creating /home/abhirami/pp_ws/src/build/robot_description/build/lib/robot_description
+[2.447s] copying robot_description/__init__.py -> /home/abhirami/pp_ws/src/build/robot_description/build/lib/robot_description
+[2.447s] running install
+[2.448s] running install_lib
+[2.449s] creating /home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages/robot_description
+[2.450s] copying /home/abhirami/pp_ws/src/build/robot_description/build/lib/robot_description/__init__.py -> /home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages/robot_description
+[2.451s] byte-compiling /home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages/robot_description/__init__.py to __init__.cpython-310.pyc
+[2.451s] running install_data
+[2.452s] creating /home/abhirami/pp_ws/src/install/robot_description/share/ament_index
+[2.452s] creating /home/abhirami/pp_ws/src/install/robot_description/share/ament_index/resource_index
+[2.452s] creating /home/abhirami/pp_ws/src/install/robot_description/share/ament_index/resource_index/packages
+[2.452s] copying resource/robot_description -> /home/abhirami/pp_ws/src/install/robot_description/share/ament_index/resource_index/packages
+[2.452s] copying package.xml -> /home/abhirami/pp_ws/src/install/robot_description/share/robot_description
+[2.452s] running install_egg_info
+[2.457s] Copying ../build/robot_description/robot_description.egg-info to /home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages/robot_description-0.0.0-py3.10.egg-info
+[2.459s] running install_scripts
+[2.510s] writing list of installed files to '/home/abhirami/pp_ws/src/build/robot_description/install.log'
+[2.570s] Invoked command in '/home/abhirami/pp_ws/src/robot_description' returned '0': PYTHONPATH=/home/abhirami/pp_ws/src/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_description build --build-base /home/abhirami/pp_ws/src/build/robot_description/build install --record /home/abhirami/pp_ws/src/build/robot_description/install.log --single-version-externally-managed install_data

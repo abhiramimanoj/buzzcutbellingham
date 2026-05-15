@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: robot-control-app
+Version: 0.0.0
+Summary: Deterministic keyboard control for a robot arm using direct joint trajectory commands
+Home-page: UNKNOWN
+Maintainer: abhirami
+Maintainer-email: abhiramimrd@gmail.com
+License: Apache-2.0
+Platform: UNKNOWN
+
+UNKNOWN
+

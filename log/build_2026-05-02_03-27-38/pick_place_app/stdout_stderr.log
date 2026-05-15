@@ -1,0 +1,20 @@
+running egg_info
+writing ../../build/pick_place_app/pick_place_app.egg-info/PKG-INFO
+writing dependency_links to ../../build/pick_place_app/pick_place_app.egg-info/dependency_links.txt
+writing entry points to ../../build/pick_place_app/pick_place_app.egg-info/entry_points.txt
+writing requirements to ../../build/pick_place_app/pick_place_app.egg-info/requires.txt
+writing top-level names to ../../build/pick_place_app/pick_place_app.egg-info/top_level.txt
+reading manifest file '../../build/pick_place_app/pick_place_app.egg-info/SOURCES.txt'
+writing manifest file '../../build/pick_place_app/pick_place_app.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_egg_info
+removing '/home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/pick_place_app/pick_place_app.egg-info to /home/abhirami/pp_ws/install/pick_place_app/lib/python3.10/site-packages/pick_place_app-0.0.0-py3.10.egg-info
+running install_scripts
+Installing move_arm script to /home/abhirami/pp_ws/install/pick_place_app/lib/pick_place_app
+Installing pick_place_node script to /home/abhirami/pp_ws/install/pick_place_app/lib/pick_place_app
+Installing pick_place_node_v2 script to /home/abhirami/pp_ws/install/pick_place_app/lib/pick_place_app
+writing list of installed files to '/home/abhirami/pp_ws/build/pick_place_app/install.log'

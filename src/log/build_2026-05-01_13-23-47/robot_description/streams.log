@@ -1,0 +1,11 @@
+[1.263s] Invoking command in '/home/abhirami/pp_ws/src/robot_description': PYTHONPATH=/home/abhirami/pp_ws/src/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_description build --build-base /home/abhirami/pp_ws/src/build/robot_description/build install --record /home/abhirami/pp_ws/src/build/robot_description/install.log --single-version-externally-managed
+[1.663s] running egg_info
+[1.664s] creating ../build/robot_description/pick_place_app.egg-info
+[1.665s] writing ../build/robot_description/pick_place_app.egg-info/PKG-INFO
+[1.665s] writing dependency_links to ../build/robot_description/pick_place_app.egg-info/dependency_links.txt
+[1.665s] writing entry points to ../build/robot_description/pick_place_app.egg-info/entry_points.txt
+[1.665s] writing requirements to ../build/robot_description/pick_place_app.egg-info/requires.txt
+[1.665s] writing top-level names to ../build/robot_description/pick_place_app.egg-info/top_level.txt
+[1.665s] writing manifest file '../build/robot_description/pick_place_app.egg-info/SOURCES.txt'
+[1.667s] error: package directory 'pick_place_app' does not exist
+[1.696s] Invoked command in '/home/abhirami/pp_ws/src/robot_description' returned '1': PYTHONPATH=/home/abhirami/pp_ws/src/build/robot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhirami/pp_ws/src/install/robot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/robot_description build --build-base /home/abhirami/pp_ws/src/build/robot_description/build install --record /home/abhirami/pp_ws/src/build/robot_description/install.log --single-version-externally-managed
